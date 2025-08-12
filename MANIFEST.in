@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include hr_awesome *.css
+recursive-include hr_awesome *.csv
+recursive-include hr_awesome *.html
+recursive-include hr_awesome *.ico
+recursive-include hr_awesome *.js
+recursive-include hr_awesome *.json
+recursive-include hr_awesome *.md
+recursive-include hr_awesome *.png
+recursive-include hr_awesome *.py
+recursive-include hr_awesome *.svg
+recursive-include hr_awesome *.txt
+recursive-exclude hr_awesome *.pyc
