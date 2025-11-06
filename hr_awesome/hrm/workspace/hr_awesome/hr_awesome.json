@@ -11,7 +11,7 @@
  "idx": 0,
  "indicator_color": "",
  "is_hidden": 0,
- "label": "HR Addon",
+ "label": "HR Awesome",
  "links": [
   {
    "hidden": 0,
@@ -417,16 +417,6 @@
   {
    "hidden": 0,
    "is_query_report": 1,
-   "label": "Employee Late Report",
-   "link_count": 0,
-   "link_to": "Employee Attendance Late For Absent",
-   "link_type": "Report",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
    "label": "Missing Attendance Report",
    "link_count": 0,
    "link_to": "Missing Attendance Report",
@@ -466,22 +456,13 @@
   },
   {
    "hidden": 0,
-   "is_query_report": 1,
-   "label": "Employee Attendance Late For Absent",
-   "link_count": 0,
-   "link_to": "Employee Attendance Late For Absent",
-   "link_type": "Report",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
    "is_query_report": 0,
    "label": "Absent Report",
    "link_count": 0,
    "link_to": "Absent Report",
    "link_type": "Report",
    "onboard": 0,
+   "report_ref_doctype": "Employee Attendance",
    "type": "Link"
   },
   {
@@ -543,10 +524,10 @@
    "type": "Link"
   }
  ],
- "modified": "2025-05-21 18:56:28.848725",
- "modified_by": "shoaibmohtashim973@gmail.com",
+ "modified": "2025-10-22 14:07:39.407326",
+ "modified_by": "Administrator",
  "module": "HRM",
- "name": "HR Addon",
+ "name": "HR Awesome",
  "number_cards": [],
  "owner": "Administrator",
  "parent_page": "",
@@ -568,6 +549,7 @@
    "doc_view": "List",
    "label": "Daily Attendance Summary",
    "link_to": "Daily Attendance Summary",
+   "report_ref_doctype": "Employee Attendance",
    "type": "Report"
   },
   {
@@ -583,6 +565,7 @@
    "doc_view": "List",
    "label": "Daily Employee Attendance",
    "link_to": "Daily Employee Attendance",
+   "report_ref_doctype": "Employee Attendance",
    "type": "Report"
   },
   {
@@ -598,6 +581,7 @@
    "doc_view": "List",
    "label": "Attendance Register",
    "link_to": "Attendance Register",
+   "report_ref_doctype": "Employee Attendance",
    "type": "Report"
   },
   {
@@ -613,8 +597,9 @@
    "doc_view": "List",
    "label": "Employee Individual Attendance",
    "link_to": "Employee Individual Attendance",
+   "report_ref_doctype": "Employee Attendance",
    "type": "Report"
   }
  ],
- "title": "HR Addon"
+ "title": "HR Awesome"
 }
