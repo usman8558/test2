@@ -1,0 +1,21 @@
+[
+ {
+  "allow_guest": 0,
+  "api_method": null,
+  "cron_format": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Server Script",
+  "doctype_event": "Before Save",
+  "enable_rate_limit": 0,
+  "event_frequency": "All",
+  "modified": "2025-11-06 13:14:15.274436",
+  "module": null,
+  "name": "Employee Attendance",
+  "rate_limit_count": 5,
+  "rate_limit_seconds": 86400,
+  "reference_doctype": "Employee Attendance",
+  "script": "\r\n\r\nfor row in doc.table1:\r\n    if row.check_out_1 and row.shift_out and row.early and row.weekday:\r\n        check_out_parts = [int(x) for x in str(row.check_out_1).split(\":\")]\r\n        shift_out_parts = [int(x) for x in str(row.shift_out).split(\":\")]\r\n\r\n        check_out_seconds = check_out_parts[0]*3600 + check_out_parts[1]*60 + check_out_parts[2]\r\n        shift_out_seconds = shift_out_parts[0]*3600 + shift_out_parts[1]*60 + shift_out_parts[2]\r\n\r\n        if check_out_seconds < shift_out_seconds:\r\n            diff_seconds = shift_out_seconds - check_out_seconds\r\n\r\n            hours = int(diff_seconds // 3600)\r\n            minutes = int((diff_seconds % 3600) // 60)\r\n            seconds = int(diff_seconds % 60)\r\n\r\n            row.early_going_hours = f\"{hours:02}:{minutes:02}:{seconds:02}\"\r\n        else:\r\n            row.early_going_hours = \"00:00:00\"\r\n\r\n",
+  "script_type": "DocType Event"
+ }
+]
